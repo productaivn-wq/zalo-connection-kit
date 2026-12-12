@@ -1,0 +1,30 @@
+# Secrets & local runtime sessions
+.env
+.env.*
+!.env.example
+data/
+downloads/
+*.log
+*.lock
+session.json
+profiles_registry.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db

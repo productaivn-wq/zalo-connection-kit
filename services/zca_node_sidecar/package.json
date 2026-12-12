@@ -1,0 +1,17 @@
+{
+  "name": "zalo-connect-zca-sidecar",
+  "version": "1.2.0",
+  "description": "Headless Node.js zca-js WebSocket & REST protocol sidecar for Zalo Connection Kit",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "image-size": "^2.0.4",
+    "zca-js": "^2.2.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
